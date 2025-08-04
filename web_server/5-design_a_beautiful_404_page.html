@@ -1,178 +1,98 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="hello.css">
-    <link rel="shortcut icon" href="./assets/logo1.png" type="image/x-icon">
-    <title>Not Found</title>
-
+  <head>
+    <title>404 - Page Not Found</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <style>
-        body {
-            margin-top: 0px;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            padding: 0px 20px;
-            font-size: 20px;
-        }
+      @import url("https://fonts.googleapis.com/css2?family=Anton&family=Open+Sans:wght@400;700&display=swap");
 
-        .nav {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
+      body {
+        background-color: #1a1a1a;
+        font-family: "Open Sans", sans-serif;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        color: #ddd;
+        position: relative;
+        overflow: hidden;
+      }
 
-        .nav-left {
-            font-size: 20px;
-            font-weight: 500;
-            display: flex;
-            align-items: center;
-        }
+      main {
+        padding: 2rem;
+        max-width: 600px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        z-index: 1;
+      }
 
-        .nav-left > h1 {
-            font-size: 50px;
-            font-weight: 900;
-            margin-top: 5px;
-        }
+      h1 {
+        font-family: "Anton", sans-serif;
+        text-transform: uppercase;
+        color: #0077ff;
+        font-size: 4rem;
+        margin-bottom: 1rem;
+      }
 
-        .nav-left > img {
-            margin-top: -35px;
-        }
+      p {
+        margin-bottom: 2rem;
+        line-height: 1.6;
+      }
 
+      .home-link {
+        display: inline-block;
+        font-family: "Anton", sans-serif;
+        text-transform: uppercase;
+        font-size: 1.2rem;
+        color: #fff;
+        background-color: #0077ff;
+        text-decoration: none;
+        padding: 0.5rem 1rem;
+        border-radius: 5px;
+        transition: background-color 0.3s ease;
+        margin-top: 20px;
+      }
 
-        .nav-right {
-            font-size: 20px;
-            font-weight: 500;
-            display: flex;
-            align-items: center;
-            gap: 80px;
-        }
+      .home-link:hover {
+        background-color: #005ac2;
+      }
 
+      .error-list {
+        text-align: left;
+        display: inline-block;
+      }
 
-        ul {
-            list-style-type: none;
-            display: flex;
-            align-items: center;
-            justify-content: space-around;
-            gap: 60px;
-        }
-
-        ul > li {
-            font-weight: 600;
-            transition: color 0.6s ease;
-            position: relative;
-        }
-
-
-        ul li:hover {
-            color: #6347d1;
-            font-weight: 700;
-            transition: all 0.3s ease-in-out;
-        }
-
-
-        ul li::before {
-            content: "";
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 10%;
-            height: 2px;
-            background-color: #6347d1;
-            border-radius: 10px;
-            opacity: 0;
-            visibility: hidden;
-            transition: all 0.8s ease-in-out;
-        } 
-
-        ul li:hover::before {
-            width: 100%;
-            opacity: 1;
-            visibility: visible;
-        }
-
-        button {
-            color: #ffffff;
-            font-weight: 500;
-            background-color: #6347d1;
-            padding: 10px 35px;
-            border-radius: 8px;
-            border: 1px solid white;
-            outline: none;
-            cursor: pointer;
-        }
-
-        .main-body {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-
-        .main-body-top > img{
-            display: block;
-            margin: auto;
-        }
-
-        .main-body-bottom > div > h1 {
-            color: #6347d1;
-        }
-
-        .main-body-bottom {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-
-        .main-body-bottom > div {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-
-        .home-link {
-            color: #ffffff;
-            font-size: 30px;
-            font-weight: 600;
-            background-color: #6347d1;
-            padding: 15px 60px;
-            border-radius: 20px;
-            border: 1px solid white;
-            outline: none;
-            cursor: pointer;
-            text-decoration: none;
-        }
-        
-        
+      .background-text {
+        position: absolute;
+        font-family: "Anton", sans-serif;
+        font-size: 6vw;
+        color: rgba(255, 255, 255, 0.03);
+        white-space: nowrap;
+        transform: rotate(-45deg);
+        pointer-events: none;
+        user-select: none;
+      }
     </style>
-</head>
-<body>
-    <header class="nav">
-        <div class="nav-left">
-            <img src="./assets/logo2.png" alt="logo">
-            <h1>Ronnie</h1>
-        </div>
-
-        <div class="nav-right">
-            <ul>
-                <li>Home</li>
-                <li>About Us</li>
-                <li>Technology</li>
-                <li>Blog</li>
-                <li>Contact</li>
-            </ul>
-            <button class="custom-btn">Hire Us</button>
-        </div>
-    </header>
-    <div class="main-body">
-        <div class="main-body-top">
-            <img src="./assets/full.png" alt="" draggable="false">
-        </div>
-        <div class="main-body-bottom">
-            <div>
-                <h1>Ceci n'est pas une page</h1>
-                <a href="/" class="home-link">Go Back<a>
-            </div>
-            <p style="word-wrap: normal;">The page you were searching for seems to have taken a detour into deep space. But don't worry, we're here to navigate you back to safety.</p>
-        </div>
-    </div>
-</body>
+  </head>
+  <body>
+    <div class="background-text">Ceci n'est pas une page</div>
+    <main>
+      <h1>404 - Page Not Found</h1>
+      <p>
+        Oops! It seems like you're lost. Let me help you find your way back
+        home!
+      </p>
+      <p>The following problems could be the case:</p>
+      <ul class="error-list">
+        <li>The link is broken</li>
+        <li>This page never existed</li>
+        <li>This page has been removed</li>
+      </ul>
+      <a href="/" class="home-link">Return to Oreste's home</a>
+    </main>
+  </body>
 </html>
